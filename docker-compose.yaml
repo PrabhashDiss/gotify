@@ -1,6 +1,7 @@
 services:
   gotify:
     image: gotify/server
+    restart: unless-stopped
     ports:
       - "9090:80"
     environment:
